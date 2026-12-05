@@ -1,6 +1,6 @@
 # Los Primos Barbacoas — Sitio web
 
-Sitio estático de una sola página, listo para publicarse en **GitHub Pages**.
+Sitio estático de un solo archivo, listo para publicarse en **GitHub Pages**. Sube solo index.html — todas las fotos y el video del toro están incrustados en el archivo.
 
 ## Archivos de despliegue
 
